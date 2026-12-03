@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale: 8 / 12 / 16 / 24 / 32 / 48 -->
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+
+    <!-- Radii & Touch Targets -->
+    <dimen name="radius_button">16dp</dimen>
+    <dimen name="radius_card">24dp</dimen>
+    <dimen name="button_height">66dp</dimen>
+    <dimen name="row_height">84dp</dimen>
+    <dimen name="keypad_height">68dp</dimen>
+    <dimen name="otp_box_width">68dp</dimen>
+    <dimen name="otp_box_height">76dp</dimen>
+    <dimen name="kyc_box_height">260dp</dimen>
+    <dimen name="hero_height">320dp</dimen>
+    <dimen name="scanner_height">300dp</dimen>
+    <dimen name="content_max_width">560dp</dimen>
+
+    <!-- Typography (Body >= 20sp, Headings 32-40sp, Amounts 52-56sp) -->
+    <dimen name="text_body">20sp</dimen>
+    <dimen name="text_title_sm">24sp</dimen>
+    <dimen name="text_heading">32sp</dimen>
+    <dimen name="text_heading_lg">40sp</dimen>
+    <dimen name="text_amount">52sp</dimen>
+</resources>

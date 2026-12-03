@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SeniorPay</string>
+
+    <!-- Welcome & Login -->
+    <string name="tagline">Safe &amp; simple payments for seniors</string>
+    <string name="welcome">Welcome!</string>
+    <string name="login_with_mobile">Login with Mobile</string>
+    <string name="voice_modal_title">Allow Notifications &amp; Voice?</string>
+    <string name="voice_modal_body">SeniorPay will alert you and speak payment amounts out loud so you always know what you pay.</string>
+    <string name="allow">Allow</string>
+    <string name="not_allow">Not Allow</string>
+    <string name="enter_mobile_title">Enter Mobile Number</string>
+    <string name="mobile_hint">10-digit mobile number</string>
+    <string name="get_otp">Get OTP</string>
+
+    <!-- OTP -->
+    <string name="enter_otp">Enter OTP</string>
+    <string name="otp_sent_format">Sent to +91 %1$s. (Demo: type any 4 digits)</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_name_hint">Enter your full name</string>
+    <string name="your_age">Your Age (years)</string>
+    <string name="your_age_hint">e.g. 65</string>
+    <string name="age_info_box">Only people aged 60 years or above can register.</string>
+    <string name="age_error_under_60">Sorry, you must be 60 years or older to register.</string>
+    <string name="verify_continue">Verify &amp; Continue</string>
+
+    <!-- KYC -->
+    <string name="step_2_of_4">Step 2 of 4</string>
+    <string name="upload_aadhaar_title">Upload Aadhaar Card</string>
+    <string name="kyc_placeholder">Aadhaar Card Photo Preview</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_gallery">Choose from Gallery</string>
+    <string name="upload_verify">Upload &amp; Verify</string>
+    <string name="kyc_verified_banner">KYC Verified!</string>
+    <string name="continue_cta">Continue</string>
+    <string name="camera_permission_denied">Camera permission is needed to take a photo. Please allow it in Settings.</string>
+    <string name="open_settings">Open Settings</string>
+
+    <!-- Network -->
+    <string name="step_3_of_4">Step 3 of 4</string>
+    <string name="wifi_title">You are on Wi-Fi</string>
+    <string name="wifi_body">For your safety, please turn on Mobile Data from the SIM linked to your bank.</string>
+    <string name="switch_mobile_data">Switch to Mobile Data</string>
+    <string name="mobile_data_on">Mobile Data is ON</string>
+
+    <!-- Bank -->
+    <string name="step_4_of_4">Step 4 of 4</string>
+    <string name="select_bank_title">Select Your Bank</string>
+
+    <!-- Home (English & Hindi) -->
+    <string name="namaste_en">Namaste,</string>
+    <string name="namaste_hi">नमस्ते,</string>
+    <string name="balance_suffix_en">%1$s • Balance</string>
+    <string name="balance_suffix_hi">%1$s • शेष राशि</string>
+    <string name="scan_pay_en">Scan &amp; Pay</string>
+    <string name="scan_pay_hi">स्कैन और पे</string>
+    <string name="scan_pay_sub_en">Scan any QR code</string>
+    <string name="scan_pay_sub_hi">QR कोड स्कैन करें</string>
+    <string name="pay_contact_en">Pay to Contact</string>
+    <string name="pay_contact_hi">संपर्क को भेजें</string>
+    <string name="pay_contact_sub_en">Send to family &amp; friends</string>
+    <string name="pay_contact_sub_hi">परिवार को पैसे भेजें</string>
+    <string name="transactions_en">Transactions</string>
+    <string name="transactions_hi">लेन-देन</string>
+    <string name="transactions_sub_en">Credit (CR) / Debit (DR)</string>
+    <string name="transactions_sub_hi">जमा (CR) / खर्च (DR)</string>
+    <string name="logout_en">Logout</string>
+    <string name="logout_hi">लॉग आउट</string>
+
+    <!-- Scan -->
+    <string name="scan_title_en">Scan QR Code</string>
+    <string name="scan_title_hi">QR कोड स्कैन करें</string>
+    <string name="scan_hint_en">Point the camera at the QR code</string>
+    <string name="scan_hint_hi">कैमरे को QR कोड की तरफ करें</string>
+    <string name="scan_perm_box_en">Allow camera so you can scan shop QR codes to pay.</string>
+    <string name="scan_perm_box_hi">दुकान के QR कोड स्कैन करने के लिए कैमरा अनुमति दें।</string>
+    <string name="allow_camera">Allow Camera</string>
+    <string name="demo_qr_heading">Demo QR codes (for testing)</string>
+    <string name="demo_qr_amount_label">QR with ₹250 amount</string>
+    <string name="demo_qr_plain_label">Plain QR (no amount)</string>
+    <string name="invalid_qr_error">This QR code is not a valid UPI payment code.</string>
+
+    <!-- Contacts -->
+    <string name="contacts_title_en">Pay to Contact</string>
+    <string name="contacts_title_hi">संपर्क को भेजें</string>
+
+    <!-- Pay -->
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_fixed_amount">Amount set by shop</string>
+    <string name="status_amount_confirmed">Amount confirmed</string>
+    <string name="status_enter_amount">Type amount, then press ✓</string>
+    <string name="not_enough_balance">Not enough balance</string>
+
+    <!-- Success -->
+    <string name="payment_successful_en">Payment Successful</string>
+    <string name="payment_successful_hi">भुगतान सफल हुआ</string>
+    <string name="paid_to_en">paid to</string>
+    <string name="paid_to_hi">को भुगतान किया गया</string>
+    <string name="back_to_home_en">Back to Home</string>
+    <string name="back_to_home_hi">होम पर वापस जाएं</string>
+
+    <!-- Transactions -->
+    <string name="no_transactions_en">No transactions yet</string>
+    <string name="no_transactions_hi">अभी तक कोई लेन-देन नहीं</string>
+
+    <!-- Change 1: Ask Help AI Assistant -->
+    <string name="ask_help_en">Ask Help</string>
+    <string name="ask_help_hi">मदद पूछें</string>
+    <string name="ask_help_sub_en">AI assistant answers &amp; speaks</string>
+    <string name="ask_help_sub_hi">AI सहायक से सवाल पूछें</string>
+    <string name="assistant_title_en">Ask Help</string>
+    <string name="assistant_title_hi">सहायक</string>
+    <string name="assistant_empty_title_en">Namaste! I am here to help.</string>
+    <string name="assistant_empty_title_hi">नमस्ते! मैं आपकी मदद करूँगा।</string>
+    <string name="assistant_empty_sub_en">Tap a question below or type your own.</string>
+    <string name="assistant_empty_sub_hi">नीचे कोई सवाल चुनें या लिखें।</string>
+    <string name="assistant_thinking_en">Thinking…</string>
+    <string name="assistant_thinking_hi">सोच रहा हूँ…</string>
+    <string name="assistant_listen_en">Listen</string>
+    <string name="assistant_listen_hi">सुनें</string>
+    <string name="assistant_stop_en">Stop</string>
+    <string name="assistant_stop_hi">रोकें</string>
+    <string name="assistant_input_hint_en">Type your question here…</string>
+    <string name="assistant_input_hint_hi">यहाँ अपना सवाल लिखें…</string>
+    <string name="assistant_clear_error">Could not clear chat. Please try again.</string>
+
+    <!-- Change 2: Fingerprint / Biometric Setup -->
+    <string name="biometric_step_onboarding">Final step</string>
+    <string name="biometric_step_security">Payment security</string>
+    <string name="biometric_title_fp">Set up Fingerprint</string>
+    <string name="biometric_body">Use your finger or face instead of a UPI PIN. You will be asked for it on every payment.</string>
+    <string name="biometric_setup_cta">Set up Fingerprint</string>
+    <string name="biometric_later">Later</string>
+    <string name="biometric_ready_title">Fingerprint is ready!</string>
+    <string name="biometric_ready_body">From now on, every payment is confirmed with your finger or face. No UPI PIN to remember.</string>
+    <string name="biometric_go_home">Go to Home</string>
+    <string name="biometric_no_hardware">This phone does not have fingerprint or face unlock. Payments need it.</string>
+    <string name="biometric_not_enrolled">No fingerprint or face is saved on this phone. Please add one in phone Settings, then try again.</string>
+    <string name="biometric_not_recognised">Not recognised. Please try again.</string>
+    <string name="home_biometric_title_en">Set up Fingerprint / Face</string>
+    <string name="home_biometric_title_hi">फिंगरप्रिंट / चेहरा सेट करें</string>
+    <string name="home_biometric_sub_en">Needed to make payments</string>
+    <string name="home_biometric_sub_hi">भुगतान के लिए ज़रूरी है</string>
+    <string name="pay_biometric_not_setup">Please set up fingerprint / Face ID first. It is needed for every payment.</string>
+    <string name="pay_biometric_unavailable">Fingerprint / Face ID is not available on this phone. Payment stopped.</string>
+    <string name="pay_biometric_failed">Not recognised. Payment stopped. Please try again.</string>
+    <string name="set_up_now">Set up now</string>
+
+    <!-- Face Recognition Change (EN & HI) -->
+    <string name="face_setup_title_en">Set up Face Check</string>
+    <string name="face_setup_title_hi">फेस चेक सेट करें</string>
+    <string name="face_consent_en">SeniorPay saves a secure face code, not your photo. You can delete it any time.</string>
+    <string name="face_consent_hi">SeniorPay आपकी फोटो नहीं, बल्कि सुरक्षित फेस कोड सहेजता है। आप इसे कभी भी हटा सकते हैं।</string>
+    <string name="face_start_en">Start Face Setup</string>
+    <string name="face_start_hi">फेस सेटअप शुरू करें</string>
+    <string name="face_ready_en">Your face is ready!</string>
+    <string name="face_ready_hi">आपका चेहरा सेट हो गया है!</string>
+    <string name="face_ready_body_en">From now on, every payment is confirmed safely with a quick face check.</string>
+    <string name="face_ready_body_hi">अब से हर भुगतान आपके चेहरे की जांच से सुरक्षित रूप से पक्का होगा।</string>
+    <string name="face_delete_en">Delete my face data</string>
+    <string name="face_delete_hi">मेरा फेस डेटा हटाएं</string>
+    <string name="face_delete_confirm_title_en">Delete face data?</string>
+    <string name="face_delete_confirm_title_hi">फेस डेटा हटाएं?</string>
+    <string name="face_delete_confirm_msg_en">You will need to set up your face again before making payments.</string>
+    <string name="face_delete_confirm_msg_hi">भुगतान करने से पहले आपको फिर से फेस सेटअप करना होगा।</string>
+    <string name="face_verify_title_en">Confirm it is you</string>
+    <string name="face_verify_title_hi">पुष्टि करें कि यह आप हैं</string>
+    <string name="face_verify_sub_en">Paying %1$s to %2$s</string>
+    <string name="face_verify_sub_hi">%2$s को %1$s का भुगतान</string>
+    <string name="face_try_again_en">Try again</string>
+    <string name="face_try_again_hi">फिर से कोशिश करें</string>
+    <string name="face_checking_en">Checking…</string>
+    <string name="face_checking_hi">जांच हो रही है…</string>
+    <string name="face_look_straight_en">Look straight</string>
+    <string name="face_look_straight_hi">सीधे कैमरे की ओर देखें</string>
+    <string name="face_turn_left_en">Slowly turn your head left</string>
+    <string name="face_turn_left_hi">धीरे-धीरे अपना सिर बाईं ओर घुमाएं</string>
+    <string name="face_turn_right_en">Slowly turn your head right</string>
+    <string name="face_turn_right_hi">धीरे-धीरे अपना सिर दाईं ओर घुमाएं</string>
+    <string name="face_look_straight_again_en">Look straight again</string>
+    <string name="face_look_straight_again_hi">फिर से सीधे देखें</string>
+    <string name="face_not_recognised_en">Face not recognised. Payment stopped. Please try again.</string>
+    <string name="face_not_recognised_hi">चेहरा पहचाना नहीं गया। भुगतान रोक दिया गया। कृपया फिर कोशिश करें।</string>
+    <string name="face_not_checked_en">Face not checked. Payment stopped.</string>
+    <string name="face_not_checked_hi">चेहरे की जांच नहीं हुई। भुगतान रोक दिया गया।</string>
+    <string name="face_setup_needed_en">Please set up face recognition first. It is needed for every payment.</string>
+    <string name="face_setup_needed_hi">कृपया पहले फेस पहचान सेट करें। हर भुगतान के लिए यह ज़रूरी है।</string>
+    <string name="home_face_card_title_en">Set up Fingerprint</string>
+    <string name="home_face_card_title_hi">फिंगरप्रिंट सेट करें</string>
+    <string name="home_face_card_sub_en">Needed to make payments</string>
+    <string name="home_face_card_sub_hi">भुगतान के लिए ज़रूरी है</string>
+    <string name="face_camera_denied_en">SeniorPay uses the camera to verify your face for payments. Please allow camera access in Settings.</string>
+    <string name="face_camera_denied_hi">भुगतान में चेहरे की पुष्टि के लिए कैमरा अनुमति आवश्यक है। कृपया सेटिंग्स से अनुमति दें।</string>
+    <string name="balance_hidden">••••••</string>
+    <string name="view_balance_en">View Balance</string>
+    <string name="view_balance_hi">बैलेंस देखें</string>
+    <string name="hide_balance_en">Hide Balance</string>
+    <string name="hide_balance_hi">बैलेंस छुपाएं</string>
+    <string name="face_later_hi">बाद में</string>
+    <string name="face_go_home_hi">होम पर जाएं</string>
+</resources>

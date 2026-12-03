@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="kyc_cache"
+        path="." />
+    <files-path
+        name="kyc_files"
+        path="." />
+</paths>

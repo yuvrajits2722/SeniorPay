@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_24">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/content_max_width">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:background="@color/brandSecondary"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="6dp"
+                android:text="@string/step_3_of_4"
+                android:textColor="@color/onBrandSecondary"
+                android:textSize="@dimen/text_body"
+                android:textStyle="bold" />
+
+            <FrameLayout
+                android:id="@+id/network_status_circle"
+                android:layout_width="132dp"
+                android:layout_height="132dp"
+                android:layout_marginTop="@dimen/space_48"
+                android:background="@drawable/bg_circle_orange">
+
+                <ImageView
+                    android:id="@+id/iv_network_icon"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_wifi"
+                    app:tint="@color/warning" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tv_network_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_24"
+                android:gravity="center"
+                android:text="@string/wifi_title"
+                android:textColor="@color/onSurface"
+                android:textSize="@dimen/text_heading"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_network_body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:gravity="center"
+                android:text="@string/wifi_body"
+                android:textColor="@color/muted"
+                android:textSize="@dimen/text_body" />
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/network_spinner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_24"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/brandPrimary"
+                tools:visibility="visible" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/switch_to_data_button"
+                style="@style/Widget.SeniorPay.BigButton.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_32"
+                android:text="@string/switch_mobile_data" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/network_continue_button"
+                style="@style/Widget.SeniorPay.BigButton.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_32"
+                android:text="@string/continue_cta"
+                android:visibility="gone"
+                tools:visibility="visible" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

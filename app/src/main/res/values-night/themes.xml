@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.OldAgeUPI" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brandPrimary</item>
+        <item name="colorOnPrimary">@color/onBrandPrimary</item>
+        <item name="colorPrimaryContainer">@color/brandSecondary</item>
+        <item name="colorOnPrimaryContainer">@color/onBrandSecondary</item>
+        <item name="colorSecondary">@color/brandTertiary</item>
+        <item name="colorOnSecondary">@color/onBrandTertiary</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="colorSurface">@color/surfaceSecondary</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorOnSurfaceVariant">@color/muted</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/onError</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

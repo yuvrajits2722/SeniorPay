@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_24">32dp</dimen>
+    <dimen name="space_32">40dp</dimen>
+    <dimen name="button_height">70dp</dimen>
+    <dimen name="keypad_height">74dp</dimen>
+    <dimen name="otp_box_width">76dp</dimen>
+    <dimen name="otp_box_height">84dp</dimen>
+    <dimen name="hero_height">340dp</dimen>
+    <dimen name="scanner_height">340dp</dimen>
+    <dimen name="content_max_width">720dp</dimen>
+
+    <dimen name="text_body">22sp</dimen>
+    <dimen name="text_title_sm">26sp</dimen>
+    <dimen name="text_heading">36sp</dimen>
+    <dimen name="text_heading_lg">42sp</dimen>
+    <dimen name="text_amount">56sp</dimen>
+</resources>

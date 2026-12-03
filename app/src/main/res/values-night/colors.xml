@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SeniorPay is Light Theme Only -->
+    <color name="surface">#FAFAFA</color>
+    <color name="onSurface">#111111</color>
+    <color name="surfaceSecondary">#FFFFFF</color>
+    <color name="onSurfaceSecondary">#111111</color>
+    <color name="surfaceTertiary">#F0F0F0</color>
+    <color name="onSurfaceTertiary">#333333</color>
+    <color name="surfaceInverse">#222222</color>
+    <color name="onSurfaceInverse">#FFFFFF</color>
+    <color name="brandPrimary">#1A5632</color>
+    <color name="onBrandPrimary">#FFFFFF</color>
+    <color name="brandSecondary">#E8F0EA</color>
+    <color name="onBrandSecondary">#1A5632</color>
+    <color name="brandTertiary">#D1E2D6</color>
+    <color name="onBrandTertiary">#111111</color>
+    <color name="success">#146C2E</color>
+    <color name="onSuccess">#FFFFFF</color>
+    <color name="warning">#855A00</color>
+    <color name="onWarning">#FFFFFF</color>
+    <color name="error">#BA1A1A</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="info">#005C8A</color>
+    <color name="onInfo">#FFFFFF</color>
+    <color name="border">#E0E0E0</color>
+    <color name="borderStrong">#111111</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="muted">#555555</color>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hero_height">240dp</dimen>
+    <dimen name="scanner_height">240dp</dimen>
+    <dimen name="kyc_box_height">220dp</dimen>
+    <dimen name="content_max_width">720dp</dimen>
+</resources>

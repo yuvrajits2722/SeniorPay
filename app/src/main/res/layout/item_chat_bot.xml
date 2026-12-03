@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_16"
+    android:gravity="start"
+    android:orientation="vertical">
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.SeniorPay.BigCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="20dp">
+
+        <TextView
+            android:id="@+id/tv_bot_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="340dp"
+            android:paddingHorizontal="18dp"
+            android:paddingVertical="14dp"
+            android:textColor="@color/onSurface"
+            android:textSize="21sp"
+            tools:text="Namaste Ramesh ji, your State Bank of India balance is ₹25,000." />
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/assistant_speak_button"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/assistant_listen_en"
+        android:textAllCaps="false"
+        android:textColor="@color/brandPrimary"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/brandSecondary"
+        app:cornerRadius="100dp"
+        app:icon="@drawable/ic_volume_up"
+        app:iconGravity="textStart"
+        app:iconPadding="8dp"
+        app:iconTint="@color/brandPrimary"
+        app:strokeColor="@color/brandPrimary"
+        app:strokeWidth="2dp" />
+</LinearLayout>
